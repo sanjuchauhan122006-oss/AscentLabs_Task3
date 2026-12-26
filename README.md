@@ -57,6 +57,51 @@ Through this task, I understood how inheritance, constructors and method overrid
 - Allow adding and removing club members.
 - Implement actual role-based permissions instead of only displaying them.
 
+## How to Run
+
+1. Install Java JDK on your system.
+2. Open the project folder in Visual Studio Code.
+3. Open CampusClubManager.java.
+4. Click the Run button.
+5. View the member names, roles, responsibilities
+   and permissions in the terminal.
+
+## Sample Run
+
+```text
+Member name: Sanju
+Role: President
+Responsibility: Manage club activities
+Permission: Approve events
+
+Member name: Riya
+Role: Treasurer
+Responsibility: Manage club funds
+Permission: Manage expenses
+
+Member name: Rahul
+Role: Volunteer
+Responsibility: Help in club events
+Permission: Participate in activities
+```
+
+## Reflection
+
+I developed a Campus Club Manager using
+Object-Oriented Programming concepts in Java.
+
+This task helped me understand classes, objects,
+inheritance, constructors, method overriding
+and the super keyword.
+
+I used a common Member class and separate subclasses
+for President, Treasurer and Volunteer to organize
+their responsibilities and permissions.
+
+In the future, I would like to add user input,
+dynamic member registration and role-based
+access control.
+
 ## Developed By
 
 Sanju Chauhan
